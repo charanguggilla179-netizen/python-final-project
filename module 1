@@ -1,0 +1,63 @@
+question = input("Enter question: ")
+option1 = input("Option 1: ")
+option2 = input("Option 2: ")
+option3 = input("Option 3: ")
+answer = input("Correct answer: ")
+
+print("\nQuestion:", question)
+print("1.", option1)
+print("2.", option2)
+print("3.", option3)
+questions = []
+
+while True:
+    print("\n1. Add Question")
+    print("2. View Questions")
+    print("3. Exit")
+
+    ch = input("Enter choice: ")
+
+    if ch == "1":
+        q = input("Enter question: ")
+        questions.append(q)
+
+    elif ch == "2":
+        for q in questions:
+            print(q)
+
+    elif ch == "3":
+        break
+        questions = ["Capital of India", "2+2"]
+
+        search = input("Search question: ").lower()
+
+        for q in questions:
+            if search in q.lower():
+                print("Found:", q)
+                questions = []
+
+
+                def add_question():
+                    q = input("Enter question: ")
+                    questions.append(q)
+
+
+                def display():
+                    for q in questions:
+                        print(q)
+
+
+                def menu():
+                    while True:
+                        print("\n1.Add 2.View 3.Exit")
+                        ch = input()
+
+                        if ch == "1":
+                            add_question()
+                        elif ch == "2":
+                            display()
+                        else:
+                            break
+
+
+                menu()
